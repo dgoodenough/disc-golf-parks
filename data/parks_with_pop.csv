@@ -102,3 +102,60 @@ Seattle,Volunteer Park,47.63,-122.316,48.0,5678538,16,1.8,Capitol Hill; central;
 Phoenix,Encanto Park,33.473,-112.089,222.0,6573193,5,1.9,Central; lagoon
 Phoenix,Papago Park,33.453,-111.943,1500.0,6573193,5,7.6,Zoo + botanical garden; red buttes; E
 Phoenix,South Mountain Park,33.35,-112.047,16000.0,6573193,5,7.0,Largest municipal park in US; mountainous
+Los Angeles,Griffith Park,34.1366,-118.294,4310.0,14685570,4,6.5,One of largest urban parks in US; observatory; Hollywood Sign; canyons
+Los Angeles,Elysian Park,34.081,-118.239,600.0,14685570,4,2.0,2nd largest LA park; near Dodger Stadium; central
+Los Angeles,Exposition Park,34.016,-118.286,160.0,14685570,4,3.5,USC adj; museums; stadium; transit; -1 for university
+Los Angeles,Kenneth Hahn State Rec Area,34.005,-118.37,401.0,14685570,4,7.9,Hills + lake; central LA basin views
+Los Angeles,Echo Park,34.078,-118.26,50.0,14685570,4,2.0,Iconic lake + lotus; central; too small alone
+San Francisco Bay,Golden Gate Park,37.7694,-122.4862,1017.0,11308365,17,3.7,1017 acres; museums; bison; iconic; transit-rich
+San Francisco Bay,Presidio,37.7989,-122.4662,1500.0,11308365,17,3.0,Former military post; Golden Gate views; National Park
+San Francisco Bay,Lake Merritt / Lakeside Park,37.805,-122.257,155.0,11693670,20,9.1,Oakland; tidal lagoon; central; BART
+San Francisco Bay,Tilden Regional Park,37.9,-122.247,2079.0,11693670,20,12.8,Berkeley hills; redwoods; large
+Miami,Tropical Park,25.735,-80.336,275.0,7180057,8,9.2,Lakes; central Miami-Dade; established event venue
+Miami,Crandon Park,25.718,-80.158,808.0,7166925,7,3.7,Key Biscayne; beach + nature center; less central
+Miami,Bayfront Park,25.774,-80.186,32.0,7166925,7,0.9,Downtown; small; transit-central
+Miami,Amelia Earhart Park,25.876,-80.289,515.0,7180057,8,9.9,Lakes; Hialeah; central
+Tampa,Al Lopez Park,28.014,-82.504,132.0,9339156,19,5.2,Lakes; central; near stadium
+Tampa,Lettuce Lake Park,28.079,-82.364,240.0,9941928,20,10.5,Cypress swamp boardwalk; NE; nature-focused
+Tampa,Curtis Hixon Waterfront Park,27.951,-82.462,8.0,9339156,19,0.3,Downtown riverfront; small
+Nashville,Centennial Park,36.149,-86.813,132.0,4525696,72,2.0,Parthenon replica; central; festival venue
+Nashville,Shelby Park,36.169,-86.748,361.0,4476369,73,1.9,Cumberland River; E Nashville; trails
+Nashville,Percy Warner Park,36.068,-86.899,2684.0,4481603,69,9.3,Largest; hilly; horse trails; SW
+Nashville,Bicentennial Capitol Mall State Park,36.17,-86.786,19.0,4442485,73,0.6,Downtown; small; capitol-adj
+Las Vegas,Sunset Park,36.064,-115.117,324.0,2625350,2,7.5,Central Clark Co; lake; pavilion
+Las Vegas,Floyd Lamb Park,36.312,-115.271,680.0,2629695,3,12.2,Lakes; far NW; historic ranch
+Las Vegas,Tule Springs Fossil Beds,36.38,-115.27,22650.0,2629695,3,16.1,National monument; far NW; minimal infra
+Sacramento,William Land Park,38.539,-121.504,166.0,11418016,26,3.0,Zoo; rose garden; central
+Sacramento,Discovery Park,38.608,-121.507,302.0,11418016,26,1.9,American River confluence; floods seasonally
+Sacramento,McKinley Park,38.587,-121.464,32.0,11418016,26,1.7,Historic; small; central E
+Orlando,Lake Eola Park,28.544,-81.372,43.0,11309817,25,0.6,Downtown lake; iconic but small
+Orlando,Loch Haven Park,28.57,-81.368,45.0,11309817,25,2.3,Museums cluster; central
+Orlando,Bill Frederick Park at Turkey Lake,28.471,-81.471,192.0,11357582,26,7.3,Lake; W; less central
+Baltimore,Druid Hill Park,39.321,-76.651,745.0,18904334,73,3.0,Zoo; reservoir; 3rd-oldest landscaped park in US
+Baltimore,Patterson Park,39.289,-76.579,137.0,18916731,74,1.8,Central E; historic; pagoda
+Baltimore,Federal Hill Park,39.279,-76.608,8.0,18772208,73,0.8,Iconic harbor view; tiny
+Milwaukee,Lake Park,43.071,-87.877,138.0,12984468,37,2.7,Lake Michigan bluff; Olmsted; central E
+Milwaukee,Veterans Park,43.047,-87.892,78.0,12984468,37,0.9,Lakefront; festival site; central
+Milwaukee,Whitnall Park,42.927,-88.041,660.0,12698601,36,10.3,Largest Milw Co park; botanical garden; SW suburb
+Salt Lake City,Liberty Park,40.746,-111.876,80.0,3110094,16,1.3,Central; pond; tracy aviary
+Salt Lake City,Sugar House Park,40.722,-111.858,110.0,3115069,16,3.2,Pond + pavilion; central SE
+Salt Lake City,This Is The Place Heritage Park,40.753,-111.816,450.0,3130707,17,4.0,Historic village; foothills; transit limited
+New Orleans,City Park,30.001,-90.095,1300.0,3309058,34,3.7,Live oaks; art museum; lagoons; iconic; larger than Central Park
+New Orleans,Audubon Park,29.93,-90.129,350.0,3215468,32,3.7,St Charles streetcar; oaks; -1 for golf course
+New Orleans,Crescent Park,29.955,-90.049,20.0,3293903,33,1.4,Riverfront; new; small
+Honolulu,Kapiolani Park,21.267,-157.817,300.0,1162516,3,4.0,Diamond Head adj; oldest park in HI; Waikiki
+Honolulu,Ala Moana Beach Park,21.29,-157.847,100.0,1162516,3,1.5,Beach + lagoon; central
+Honolulu,Magic Island,21.288,-157.853,30.0,1162516,3,1.5,Ala Moana peninsula; small
+Memphis,Shelby Farms Park,35.15,-89.855,4500.0,2602069,55,11.0,5x Central Park; central E; lake; trails
+Memphis,Overton Park,35.143,-89.997,342.0,2643504,54,3.0,Old-growth forest; zoo; art college; central; -1 for college adj
+Memphis,Tom Lee Park,35.132,-90.061,31.0,2634361,54,1.4,Mississippi riverfront; downtown; recently redev
+Jacksonville,Hanna Park,30.312,-81.409,450.0,3786792,26,14.8,Beach + lake; freshwater + saltwater; E coast
+Jacksonville,Friendship Fountain Park / Riverside,30.322,-81.658,50.0,3845815,31,0.7,Riverfront; downtown
+Jacksonville,Hemming Park,30.33,-81.658,1.0,3845815,31,0.2,Downtown plaza; tiny
+Buffalo,Delaware Park,42.938,-78.865,350.0,3038457,18,3.6,Olmsted; zoo adj; central N
+Buffalo,South Park,42.841,-78.829,156.0,3075182,20,4.0,Olmsted; botanical garden; S
+Birmingham,Railroad Park,33.51,-86.809,19.0,3818675,46,0.6,Downtown; modern; too small
+Birmingham,Avondale Park,33.534,-86.772,36.0,3843977,46,2.5,Central E; historic
+Birmingham,Ruffner Mountain Nature Preserve,33.564,-86.708,1040.0,3886582,46,6.7,Forest; minimal infra; central NE
+Hartford,Bushnell Park,41.766,-72.681,50.0,23611861,44,0.4,Oldest publicly-funded park in US; capitol-adj; downtown
+Hartford,Elizabeth Park,41.766,-72.729,102.0,23774122,45,2.9,Rose garden; suburban W; central

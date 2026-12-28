@@ -1,4 +1,4 @@
-"""Apply the 7-dimension rubric to every park.
+"""Apply the 8-dimension rubric to every park.
 
 Calibration anchors (preserved from user's original criteria sheet):
   Winthrop / USDGC      → total 8

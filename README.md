@@ -2,7 +2,7 @@
 
 A data-driven ranking of U.S. parks best positioned to host a **USDGC-equivalent
 major**, a metro-based, large-spectator event, distinct from the smaller-town majors
-(DDO/Emporia, etc.). It scores **103 candidate parks across 30 metros** on an
+(DDO/Emporia, etc.). It scores **160 candidate parks across 48 metros** on an
 eight-dimension rubric and produces two rankings, an Excel workbook, and an
 interactive Leaflet map.
 
@@ -23,7 +23,7 @@ exploring the question and surfacing non-obvious candidates.
 
 ## What I built
 
-103 parks across 30 metros, each scored on an eight-axis rubric, producing two
+160 parks across 48 metros, each scored on an eight-axis rubric, producing two
 rankings (Blue Sky and Classic), a formatted Excel workbook, and an interactive
 Leaflet map you can sort and explore.
 
@@ -64,7 +64,7 @@ Each dimension scores −3 to +3; the dimensions are summed for the Total.
 ## Impact
 
 Mostly it did the job I wanted: it surfaced candidates I wouldn't have considered.
-St. Louis, Fort Worth, and Boise all landed higher than my gut expected, which is
+St. Louis and Fort Worth both landed higher than my gut expected, which is
 exactly the kind of "huh, I hadn't thought about that one" the ranking was built to
 produce.
 
@@ -78,7 +78,7 @@ axes (amenities, history, beauty) that are hand-scored today.
 ## How it works
 
 ```
-candidates.py        103 parks (metro, name, lat/lng, acres, notes) + metro downtown coords
+candidates.py        160 parks (metro, name, lat/lng, acres, notes) + metro downtown coords
 rubric.py            scoring logic, per-metro DG_COMMUNITY, PARK_OVERRIDES
 pop_within_radius.py population within a radius via county centroids (2024 Census)
 score_parks.py       quick scorer → data/parks_with_pop.csv

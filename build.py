@@ -111,7 +111,7 @@ readme = [
     ("", None),
     ("What changed from the 2023 version", BOLD),
     ("  1. Population is now computed per-PARK as 100-mile-radius population sum, using 2024 Census county estimates + 2024 county centroids. Each park gets its own population number based on its location.", ARIAL),
-    ("  2. Coverage expanded: 103 candidate parks across 30 metros (was ~25 parks).", ARIAL),
+    ("  2. Coverage expanded: 160 candidate parks across 48 metros (was ~25 parks).", ARIAL),
     ("  3. Multiple candidates per metro so you can compare within-metro alternatives.", ARIAL),
     ("  4. Added new metros from your 'combined ≥2' tier you didn't get to score (NYC, DC, Boston, Philly, Phoenix, Seattle, Atlanta).", ARIAL),
     ("", None),
