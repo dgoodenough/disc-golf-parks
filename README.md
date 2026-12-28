@@ -1,33 +1,37 @@
 # Disc Golf Host Park Rankings: where a metro major could plant a flag
 
-A data-driven ranking of U.S. parks best positioned to host a **USDGC-equivalent
-major**, a metro-based, large-spectator event, distinct from the smaller-town majors
-(DDO/Emporia, etc.). It scores **160 candidate parks across 48 metros** on an
-eight-dimension rubric and produces two rankings, an Excel workbook, and an
-interactive Leaflet map.
-
-## The problem
-
 The USDGC has lived at Winthrop forever, and as disc golf keeps growing I kept
 wondering where a big-spectator, metro major could actually work. A scored ranking
 felt like a good way to compare parks on the things that matter for spectators, and,
 just as much, to learn about strong candidates I'd never have thought of on my own.
 So I built one.
 
-## Who it's for
+**160 candidate parks across 48 metros**, each scored on an eight-dimension rubric.
+Mostly it did the job I wanted: St. Louis and Fort Worth both landed higher than my gut
+expected.
 
-Mostly me, working out my own answer. The PDGA and DGPT are already talking to cities
-and parks departments about exactly this, and those conversations weigh far more than
-a blue-sky score can. This isn't trying to advise them. It's a framework for
-exploring the question and surfacing non-obvious candidates.
+There's no live site. To explore the map, download the repo and open `parks_viz.html` in a browser
+(it needs a connection for the map tiles).
 
-## What I built
+## What it does
 
-160 parks across 48 metros, each scored on an eight-axis rubric, producing two
-rankings (Blue Sky and Classic), a formatted Excel workbook, and an interactive
-Leaflet map you can sort and explore.
+- **Two rankings**, Blue Sky and Classic, of parks that could host a **USDGC-equivalent
+  major**: a metro-based, large-spectator event, distinct from the smaller-town majors
+  (DDO/Emporia, etc.).
+- **An interactive Leaflet map** with a table you can sort and explore (`parks_viz.html`).
+- **A formatted Excel workbook** (`Disc Golf Tournament Parks - 2026 Refresh.xlsx`) with six
+  sheets:
 
-## Key product and technical decisions
+| Sheet | What's in it |
+|---|---|
+| **README** | What the workbook is and how to read it |
+| **Blue Sky Rankings** | The primary ranking |
+| **Classic Rankings** | The same parks, with the penalty for a weak local scene kept |
+| **By Metro** | Within-metro comparison |
+| **Criteria** | The rubric reference |
+| **Reference Anchors** | Winthrop / EO / DDO, for sanity-checking the scale |
+
+## Key decisions
 
 - **Blue Sky vs. Classic, because the obvious metric punished the right answer.** The
   original methodology penalized a weak local disc golf scene, which dragged down
@@ -61,34 +65,16 @@ Each dimension scores −3 to +3; the dimensions are summed for the Total.
 | **History** | Narrative hook / age (+) vs. contaminated land, cemetery (−) |
 | **Beauty** | Waterfront, tree variety, vistas (+) vs. highway-adjacent, golf course (−) |
 
-## Impact
-
-Mostly it did the job I wanted: it surfaced candidates I wouldn't have considered.
-St. Louis and Fort Worth both landed higher than my gut expected, which is
-exactly the kind of "huh, I hadn't thought about that one" the ranking was built to
-produce.
-
-## V2 roadmap
-
-Honestly, this one stays a fun blue-sky generator. I don't think it has the legs to
-become something polished and professional, and that's fine. If I came back to it,
-the highest-value change is **richer park metadata** to firm up the judgment-call
-axes (amenities, history, beauty) that are hand-scored today.
-
 ## How it works
 
-```
-candidates.py        160 parks (metro, name, lat/lng, acres, notes) + metro downtown coords
-rubric.py            scoring logic, per-metro DG_COMMUNITY, PARK_OVERRIDES
-pop_within_radius.py population within a radius via county centroids (2024 Census)
-score_parks.py       quick scorer → data/parks_with_pop.csv
-build.py             builds the ranked Excel workbook (5 sheets)
-build_viz.py         builds parks.json + parks_viz.html (Leaflet map + sortable table)
-```
-
-The workbook has five sheets: **Blue Sky Rankings**, **Classic Rankings**, **By
-Metro** (within-metro comparison), **Criteria** (the rubric reference), and
-**Reference Anchors** (Winthrop / EO / DDO, for sanity-checking the scale).
+| File | Role |
+|---|---|
+| `candidates.py` | 160 parks (metro, name, lat/lng, acres, notes) + metro downtown coords |
+| `rubric.py` | Scoring logic, per-metro `DG_COMMUNITY`, `PARK_OVERRIDES` |
+| `pop_within_radius.py` | Population within a radius via county centroids (2024 Census) |
+| `score_parks.py` | Quick scorer → `data/parks_with_pop.csv` |
+| `build.py` | Builds the ranked Excel workbook |
+| `build_viz.py` | Builds `parks.json` + `parks_viz.html` (Leaflet map + sortable table) |
 
 ```bash
 pip install -r requirements.txt
@@ -98,12 +84,16 @@ python build_viz.py    # → parks.json + parks_viz.html
 
 ## Data sources and caveats
 
+- **This is a blue-sky score, not advice.** The PDGA and DGPT are already talking to
+  cities and parks departments about exactly this, and those conversations weigh far more
+  than a score can.
 - **Population:** U.S. Census Bureau 2024 county population estimates
   (`co-est2024-alldata`) + 2024 county Gazetteer centroids. Both public domain.
 - **Acreage:** city park systems, Wikipedia, TPL ParkServe. Cross-check before any
   serious use.
-- **Amenities / History / Beauty** are judgment calls. Treat scores as starting
-  points, not gospel.
+- **Amenities / History / Beauty** are hand-scored judgment calls. Treat scores as starting
+  points, not gospel. If I came back to it, richer park metadata to firm up those three
+  axes is the highest-value change.
 - **Centrality** uses straight-line distance with manual overrides; it doesn't fully
   capture last-mile transit quality.
 
