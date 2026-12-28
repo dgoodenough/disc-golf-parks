@@ -7,8 +7,7 @@ just as much, to learn about strong candidates I'd never have thought of on my o
 So I built one.
 
 **160 candidate parks across 48 metros**, each scored on an eight-dimension rubric.
-Mostly it did the job I wanted: St. Louis and Fort Worth both landed higher than my gut
-expected.
+Mostly it did the job I wanted: St. Louis landed higher than my gut expected.
 
 There's no live site. To explore the map, download the repo and open `parks_viz.html` in a browser
 (it needs a connection for the map tiles).
